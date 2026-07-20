@@ -167,15 +167,30 @@ Show Score & Percentage
 
 ## 🏠 Quiz Interface
 
-> 📷 Add Screenshot Here
+> 📷   <img src="./Screenshot 2026-07-20 183312.png" alt="">
 
 ---
 
 ## 📊 Result Page
 
-> 📷 Add Screenshot Here
+> 📷 <img src="./Screenshot 2026-07-20 183346.png" alt="">
 
 ---
+
+## 🎥 Project Demo
+
+<p align="center">
+
+Watch the complete working demonstration of the **7 Wonders Image Slider** by clicking the button below.
+<p><strong>🎥 Click the button below to watch the complete working demonstration of this Image Slider project.</strong></p>
+
+<a href="https://go.screenpal.com/watch/cOifXPnUDXp" target="_blank">
+
+<img src="https://img.shields.io/badge/▶️%20Watch%20Project%20Demo-Click%20Here-red?style=for-the-badge&logo=googleplay&logoColor=white">
+
+</a>
+
+</p>
 
 # 🚀 Future Improvements
 
