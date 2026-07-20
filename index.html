@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Quiz App</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+      <h1>JavaScript Quiz App</h1>
+    <div class="main">
+      
+      <section class="timer">
+            <span>00</span> : <span>60</span>
+        </section>
+
+      <form class="Quizform">
+        <h2 id="question">Question IS here</h2>
+
+        <div class="options">
+          <label class="option option1 "><input type="radio" name="answer" value="" />Question 1</label>
+          <label class="option option2"><input type="radio" name="answer"  value=""/>Question 2</label>
+          <label class="option option3"><input type="radio" name="answer"  value=""/>Question 3</label>
+          <label class="option option4"><input type="radio" name="answer"  value=""/>Question 4</label>
+        </div>
+
+        <div class="buttons">
+          <button type="button" class="prev no-cursor">Previous</button>
+          <button type="button" class="next no-cursor">Next</button>
+          <button type="button" class="submit no-cursor">Submit</button>
+        </div>
+      </form>
+
+
+      </div>
+      <div class="Quizresult" style="display: none;">
+    <h1> Quiz Completed</h1>
+
+    <div class="result-card">
+
+        <div class="Correct-Answer">
+            <h3>Correct Answers</h3>
+            <p id="correctAnswer">0</p>
+        </div>
+
+        <div class="Wrong-Answer">
+            <h3>Wrong Answers</h3>
+            <p id="wrongAnswer">0</p>
+        </div>
+
+        <div class="Score">
+            <h3>Score</h3>
+            <p id="score">0 / 10</p>
+        </div>
+
+        <div class="Marks">
+            <h3>Percentage</h3>
+            <p id="percentage">0%</p>
+        </div>
+
+        <div class="Result">
+            <h3>Result</h3>
+            <p id="status">Fail ❌</p>
+        </div>
+
+    </div>
+
+</div>
+  </body>
+
+  <script src="Quiz.js"></script>
+</html>
+```
