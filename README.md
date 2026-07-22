@@ -184,7 +184,7 @@ Show Score & Percentage
 Watch the complete working demonstration of the **7 Wonders Image Slider** by clicking the button below.
 <p><strong>🎥 Click the button below to watch the complete working demonstration of this Image Slider project.</strong></p>
 
-<a href="https://go.screenpal.com/watch/cOifXPnUDXp" target="_blank">
+<a href="https://drive.google.com/file/d/1lP-AClsumSccUX8EXOGQSQtcch4G1e2M/view?usp=sharing" target="_blank">
 
 <img src="https://img.shields.io/badge/▶️%20Watch%20Project%20Demo-Click%20Here-red?style=for-the-badge&logo=googleplay&logoColor=white">
 
